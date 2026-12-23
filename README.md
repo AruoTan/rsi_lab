@@ -1,6 +1,6 @@
 # Micro-RSI Lab (`rsi_lab`)
 
-面向**非平稳持续学习**的轻量级、可验证、可复现**递归自我改进（Recursive Self-Improvement, RSI）**最小闭环实验仓库。
+面向**非平稳持续学习**的轻量级、可验证、可复现递归自我改进（Recursive Self-Improvement, RSI）最小闭环实验仓库。
 
 ## 核心特点
 
